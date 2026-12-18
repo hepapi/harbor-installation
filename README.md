@@ -1,6 +1,6 @@
 # Harbor — RHEL Üzerinde Resmi Kurulum Rehberi
 
-Son kontrol: **11 Kasım 2026**. Güncel kararlı sürüm: **v2.16.0** ([resmi release](https://github.com/goharbor/harbor/releases/tag/v2.16.0)). Bu rehber, resmi Docker Compose tabanlı installer ile **yeni bir Harbor kurulumu** içindir.
+Son kontrol: **18 Aralık 2026**. Güncel kararlı sürüm: **v2.16.0** ([resmi release](https://github.com/goharbor/harbor/releases/tag/v2.16.0)). Bu rehber, resmi Docker Compose tabanlı installer ile **yeni bir Harbor kurulumu** içindir.
 
 ## 1. Sunucu gereksinimleri
 
@@ -117,7 +117,7 @@ sudo tar -xzf "$HARBOR_PACKAGE" -C /opt
 
 ## 4. HTTPS sertifikasını hazırla
 
-[Resmi HTTPS rehberine](https://goharbor.io/docs/2.15.0/install-config/configure-https/) göre kurum CA'sından veya güvenilir bir sertifika otoritesinden alınmış sertifika ve özel anahtarı hazırla. Sertifikanın SAN alanı Harbor hostname'ini içermeli. `server.crt` sunucu sertifikasını ve varsa ara CA zincirini, `ca.crt` güvenilecek kök CA sertifikasını içermelidir.
+[Resmi HTTPS rehberine](https://goharbor.io/docs/2.16.0/install-config/configure-https/) göre kurum CA'sından veya güvenilir bir sertifika otoritesinden alınmış sertifika ve özel anahtarı hazırla. Sertifikanın SAN alanı Harbor hostname'ini içermeli. `server.crt` sunucu sertifikasını ve varsa ara CA zincirini, `ca.crt` güvenilecek kök CA sertifikasını içermelidir.
 
 Sertifika dosyalarını `$HOME/harbor-tls` altına yerleştir ve doğrula:
 
@@ -238,7 +238,7 @@ sudo docker run --rm harbor.example.com/registry-validation/busybox:1.37.0 echo 
 sudo docker logout harbor.example.com
 ```
 
-UI'da `registry-validation/busybox` altında `1.37.0` etiketi görünmeli; container `Harbor testi basarili` yazmalıdır. Push ve yeniden pull çıktılarındaki digest değerleri aynı olmalıdır. Docker tag/push işlemleri için [resmi Harbor rehberi](https://goharbor.io/docs/2.15.0/install-config/run-installer-script/) esas alınmıştır.
+UI'da `registry-validation/busybox` altında `1.37.0` etiketi görünmeli; container `Harbor testi basarili` yazmalıdır. Push ve yeniden pull çıktılarındaki digest değerleri aynı olmalıdır. Docker tag/push işlemleri için [resmi Harbor rehberi](https://goharbor.io/docs/2.16.0/install-config/run-installer-script/) esas alınmıştır.
 
 ## 9. Loglar ve yeniden başlatma
 
@@ -332,9 +332,9 @@ Kaynak: [resmi Proxy Cache rehberi](https://goharbor.io/docs/main/administration
 ## Resmi kaynaklar ve doğrulama sınırı
 
 - [Güncel kararlı release](https://github.com/goharbor/harbor/releases/latest) — bu rehber v2.16.0'a sabitlenmiştir; sürüm değişirse paket adı ve SHA-256 değerleri birlikte güncellenmelidir.
-- [Harbor kurulum dokümanı](https://goharbor.io/docs/main/install-config/) — `main` hareketli dokümantasyondur. Kontrol sırasında 2.16.0 doküman adresleri erişilebilir olmadığı için sürüme özgü ayarlar release'in kendi şablon ve installer kaynaklarından doğrulandı.
+- [Harbor kurulum dokümanı](https://goharbor.io/docs/main/install-config/) — `main` hareketli dokümantasyondur; sürüme özgü sayfalar için `docs/2.16.0` adresleri kullanılır.
 - [Docker RHEL kurulumu](https://docs.docker.com/engine/install/rhel/)
 - [Harbor Red Hat CA güven deposu adımları](https://goharbor.io/docs/main/install-config/troubleshoot-installation/)
-- [Harbor HTTPS yapılandırması](https://goharbor.io/docs/2.15.0/install-config/configure-https/)
+- [Harbor HTTPS yapılandırması](https://goharbor.io/docs/2.16.0/install-config/configure-https/)
 
 Bu dosyadaki komutlar kaynak ve Bash sözdizimi açısından kontrol edilmiştir. Bu çalışma sırasında sunucu üzerinde Harbor kurulumu ve uçtan uca runtime testi yapılmamıştır; 8. bölüm kurulum doğrulama adımlarını içerir.

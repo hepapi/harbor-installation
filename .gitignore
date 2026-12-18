@@ -7,3 +7,7 @@
 *.pfx
 harbor.yml
 harbor-local-test/
+
+# Harbor ile ilgisi olmayan notlar (RKE2 Traefik config)
+traefil
+Untitled-1.md
